@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Guess What??</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">Guess What??</h1>
+
+<div id="setup">
+
+<h2>Start Game</h2>
+
+<input id="username" placeholder="Username">
+
+<input id="age" type="number" placeholder="Age">
+
+<label>Words per player</label>
+<select id="words">
+<option>3</option>
+<option>5</option>
+<option>7</option>
+<option>10</option>
+</select>
+
+<label>Time per word</label>
+<select id="time">
+<option value="60">1 min</option>
+<option value="120">2 min</option>
+<option value="180">3 min</option>
+</select>
+
+<label>Genre</label>
+<select id="genre">
+<option>random</option>
+<option>movies</option>
+<option>songs</option>
+<option>brands</option>
+<option>countries</option>
+<option>dictionary</option>
+</select>
+
+<button onclick="startGame()">Start</button>
+
+</div>
+
+
+<div id="game" style="display:none">
+
+<div class="topbar">
+<div id="timer">60</div>
+<div id="score">Score: 0</div>
+</div>
+
+<div id="wordBox"></div>
+
+<div class="phScale" id="scale"></div>
+
+<div class="chat">
+
+<div id="messages"></div>
+
+<input id="chatInput" placeholder="Type hint...">
+<button onclick="sendHint()">Send</button>
+
+</div>
+
+</div>
+
+
+<div id="snakeScreen" style="display:none">
+
+<h2>Waiting for player...</h2>
+<canvas id="snake" width="400" height="400"></canvas>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
